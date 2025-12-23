@@ -3,8 +3,8 @@ package db
 import (
 	"strings"
 
-	"github.com/bestruirui/go-backend-template/internal/conf"
-	"github.com/bestruirui/go-backend-template/internal/model"
+	"github.com/fengyuanluo/go-backend-template/internal/conf"
+	"github.com/fengyuanluo/go-backend-template/internal/model"
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"
 	"gorm.io/gorm/logger"

@@ -4,14 +4,15 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/bestruirui/go-backend-template/internal/conf"
-	"github.com/bestruirui/go-backend-template/internal/db"
-	"github.com/bestruirui/go-backend-template/internal/op"
-	_ "github.com/bestruirui/go-backend-template/internal/server/handlers"
-	"github.com/bestruirui/go-backend-template/internal/server/middleware"
-	"github.com/bestruirui/go-backend-template/internal/server/router"
-	"github.com/bestruirui/go-backend-template/internal/utils/log"
-	"github.com/bestruirui/go-backend-template/internal/utils/shutdown"
+	"github.com/fengyuanluo/go-backend-template/docs"
+	"github.com/fengyuanluo/go-backend-template/internal/conf"
+	"github.com/fengyuanluo/go-backend-template/internal/db"
+	"github.com/fengyuanluo/go-backend-template/internal/op"
+	_ "github.com/fengyuanluo/go-backend-template/internal/server/handlers"
+	"github.com/fengyuanluo/go-backend-template/internal/server/middleware"
+	"github.com/fengyuanluo/go-backend-template/internal/server/router"
+	"github.com/fengyuanluo/go-backend-template/internal/utils/log"
+	"github.com/fengyuanluo/go-backend-template/internal/utils/shutdown"
 	"github.com/gin-gonic/gin"
 	"github.com/spf13/cobra"
 )
@@ -34,6 +35,9 @@ var startCmd = &cobra.Command{
 		} else {
 			gin.SetMode(gin.ReleaseMode)
 		}
+
+		docs.SwaggerInfo.Host = fmt.Sprintf("%s:%d", conf.AppConfig.Server.Host, conf.AppConfig.Server.Port)
+		docs.SwaggerInfo.BasePath = "/api"
 
 		r := gin.New()
 

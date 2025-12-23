@@ -4,8 +4,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/bestruirui/go-backend-template/internal/server/auth"
-	"github.com/bestruirui/go-backend-template/internal/server/resp"
+	"github.com/fengyuanluo/go-backend-template/internal/server/auth"
+	"github.com/fengyuanluo/go-backend-template/internal/server/resp"
 	"github.com/gin-gonic/gin"
 )
 

@@ -3,8 +3,8 @@ package auth
 import (
 	"time"
 
-	"github.com/bestruirui/go-backend-template/internal/conf"
-	"github.com/bestruirui/go-backend-template/internal/op"
+	"github.com/fengyuanluo/go-backend-template/internal/conf"
+	"github.com/fengyuanluo/go-backend-template/internal/op"
 	"github.com/golang-jwt/jwt/v5"
 )
 
